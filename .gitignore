@@ -2,6 +2,9 @@
 .gradle/
 build/
 
+#Minecraft Data
+run/
+
 # IntelliJ IDEA
 .idea/
 *.iml
