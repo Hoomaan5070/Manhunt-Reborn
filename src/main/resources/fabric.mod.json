@@ -1,0 +1,24 @@
+{
+  "schemaVersion": 1,
+  "id": "manhunt_reborn",
+  "version": "${version}",
+  "name": "Manhunt: Reborn",
+  "icon": "pack.png",
+  "description": "Manhunt: Reborn is a Fabric mod featuring an automated Runner vs. Hunter game mode, random teleportation, a Hunter tracking compass, a dedicated lobby, and automatic match detection.",
+  "authors": [
+    "Hoomaan5070"
+  ],
+  "license": "MIT",
+  "environment": "*",
+  "entrypoints": {
+    "main": [
+      "com.hoomaan5070.manhuntreborn.ManhuntRebornMod"
+    ]
+  },
+  "depends": {
+    "fabricloader": ">=0.20.1",
+    "minecraft": "26.3",
+    "fabric-command-api-v2": "*",
+    "fabric-resource-loader-v0": "*"
+  }
+}
