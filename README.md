@@ -7,7 +7,7 @@
 - **Runner vs. Hunter gameplay** – One living player is selected as the Runner; all other living participants become Hunters.
 - **Individual role titles** – The Runner sees a green `RUNNER` title and the Ender Dragon objective. Hunters see a red `HUNTER` title and the selected Runner's name as their objective.
 - **Hunter Tracker** – Hunters receive a compass that tracks the living Runner.
-- **Safe randomized match starts** – Living participants are moved to safe ground between 20 and 100 blocks from the start command block.
+- Safe randomized match starts – Living participants are moved to safe ground between 20 and 100 blocks from the start command block. If no suitable positions are found, the search radius progressively expands to 150, 200, 300, 500, and up to 1000 blocks.
 - **Fixed lobby spawn** – First join, rejoin, `/leave`, and match resets return players to the fixed lobby spawn point.
 - **Lobby protection** – Players in the lobby receive continuous Regeneration and Resistance effects and are kept in Adventure Mode.
 - **Disconnect handling** – A Runner disconnecting during a match is treated as eliminated. A disconnected Hunter is removed from that match.
