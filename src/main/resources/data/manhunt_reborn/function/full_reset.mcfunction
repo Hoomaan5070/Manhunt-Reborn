@@ -1,15 +1,10 @@
+schedule clear manhunt_reborn:full_reset
 scoreboard players set #match mh.state 0
-gamemode adventure @a
+scoreboard players set #match mh.setup 0
 scoreboard players set #travel mh.travel 0
-scoreboard players reset @a mh.role
-scoreboard players reset @a mh.lastdeath
-scoreboard players reset @a mh.dragon
-clear @a minecraft:compass
-tag @a add manhunt.lobby
-effect give @a[tag=manhunt.lobby] minecraft:regeneration 5 255 true
-effect give @a[tag=manhunt.lobby] minecraft:resistance 5 255 true
-item replace entity @a weapon.mainhand with air
-item replace entity @a weapon.offhand with air
-spawnpoint @a 8 248 9
-tp @a 8.5 248 9.5
-tellraw @a [{"text":"[Manhunt] The match has been reset. Everyone has returned to the lobby.","color":"yellow"}]
+scoreboard players set #teleport_success mh.travel 0
+
+title @a clear
+execute as @a[tag=manhunt.active] run function manhunt_reborn:spawn_lobby
+
+tellraw @a [{"text":"[Manhunt] ","color":"yellow"},{"text":"The match has been reset. Everyone has returned to the lobby.","color":"white"}]

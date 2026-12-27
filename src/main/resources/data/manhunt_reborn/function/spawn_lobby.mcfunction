@@ -1,6 +1,4 @@
-gamemode adventure @s
-tag @s add manhunt.lobby
-spawnpoint @s 8 248 9
-tp @s 8.5 248 9.5
-effect give @s minecraft:regeneration 5 255 true
-effect give @s minecraft:resistance 5 255 true
+# Keep player-specific statistics reset here. The Java lobby command is the
+# single authoritative place for teleport, inventory, gamemode, tags and effects.
+scoreboard players set @s mh.dragon 0
+manhunt_lobby_spawn

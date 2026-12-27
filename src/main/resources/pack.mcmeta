@@ -1,6 +1,7 @@
 {
   "pack": {
-    "description": "Manhunt: Reborn - Minecraft Manhunt Gameplay Resources",
-    "pack_format": 0
+    "description": "Manhunt: Reborn - Minecraft 26.3 Datapack",
+    "min_format": [121, 0],
+    "max_format": [121, 0]
   }
 }

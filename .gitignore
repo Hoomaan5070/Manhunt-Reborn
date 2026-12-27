@@ -1,32 +1,5 @@
-# Gradle
-.gradle/
-build/
-
-#Minecraft Data
-run/
-
-# IntelliJ IDEA
-.idea/
-*.iml
-*.ipr
-*.iws
-
-# Java
-*.class
-
-# Operating System
-.DS_Store
-Thumbs.db
-desktop.ini
-
-# Logs
+/run/
+/build/
+/.gradle/
+/.idea/
 *.log
-
-# Temporary files
-*.tmp
-*.bak
-*~
-
-# Local environment
-.env
-.env.*
